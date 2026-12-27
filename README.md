@@ -1,5 +1,4 @@
-# MedfarCodingTestV2
-The medfar coding test (version 2.0) for new employees
+
 ---
 ## Introduction
 This project is a simple web application using the following technologies:
